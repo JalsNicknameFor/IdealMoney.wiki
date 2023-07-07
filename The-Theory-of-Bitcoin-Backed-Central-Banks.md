@@ -12,7 +12,7 @@ Theymos’ observation is apolitical in direct interpretation but reading betwee
 
 > +1 theymos.  Don't use this patch, it'll make you incompatible with the network, to your own detriment.We can phase in a change later if we get closer to needing it.
 
-**The dialogue that ensures is significant: **
+**The dialogue that ensures is significant:**
 
 > Jgarzik: IMO it's a marketing thing.  It's tough to get people to buy into a system, if the network is technically incapable of supporting high transaction rates.
 
