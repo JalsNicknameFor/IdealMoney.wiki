@@ -1,4 +1,4 @@
-Introduction
+### Introduction
 
 I have been talking, at meetings, about my ideas on the topic of Ideal Money for a few years now while the world, by coincidence, has passed through and into some financial/economic crises that have been quite interrelated to the systems or varieties of money that have been recently in use.
 	
@@ -8,7 +8,7 @@ And earlier the “panic of 2008”, which was quite severe and somehow very rem
 	
 (So there, somehow, came into being a flood of “sub-prime mortgages” which led to floods of “derivatives” which were, unjustifiably, advertised as being of high “investment grade”). (This economic crisis had a particularly dramatic impact in Iceland through an enterprise there called “Icesave”.)
 
-Honesty is the Best Policy
+### Honesty is the Best Policy
 
 When I spoke at an economics meeting in Tampa, Florida, in 2001, on the topic of “Ideal Money”.   I suggested the use of an “ICPI” index for the definition of the proper value for an “ideal” money. Here ICPI stood for “Industrial Consumption Price Index” (which would be a sort of index which could naturally be calculated from world market prices). But I did not have any specific proposals, like prices for copper, or platinum, or electric energy to suggest for the index.
 	
@@ -22,7 +22,7 @@ If the Canadian money unit is “targeted” for 2% inflation and if it gains in
 	
 My natural presumption is that the authorities responsible for national currencies, during this time period (since 1971) have effectively calculated their strategies on a basis of how respectable (from a classical viewpoint parallel to “Gresham’s Law”) they seek to appear to be, in comparison to other national paper fiat monies and in comparison to the US dollar.  
 
-Some History of Institutions Created to Promote Savings by Individual Savers
+### Some History of Institutions Created to Promote Savings by Individual Savers
 
 The first case of a “Postal Savings Bank” was established in the UK in 1861 paying interest at 2.5%.  In the USA a comparable system was established in 1911 but was discontinued in 1966 (although “postal money orders” continue to be available). When visiting Shenzhen in China recently as a tourist, I was surprised to see a “Postal Savings Bank” in existence there. And I later learned that at this time the largest such national system is that in Japan. 
 	
@@ -32,7 +32,7 @@ Earlier in their modern history the “savings and loan associations” in the U
 	
 But when the great tide of inflation flowed in from Washington’s definitive break (in 1971) with providing, for the IMF member states, a gold quota for the dollar, and with various cases of corruption in the S. & L. area that arose derived from relaxation of earlier versions of strong regulatory standards, the result ultimately was that the FSLIC (which had borne the great weight of bailouts) was simply abolished and all of its remaining insureds were put under the umbrella of the FDIC (which had previously also insured the institutions called “savings banks” besides of its main function of insuring small or modest sized deposit accounts in retail commercial banks)). Before being effectively terminated, the “S&L’s” in the USA were perhaps comparable to “Icesave” and that comparison suggests also how their investments may have had weaknesses with regard to risk probabilities. So, under extreme variations in the general economic/financial climate, they were not able to survive (although their customers were generally comfortably protected by the FSLIC insurance program).
 
-Conditions for the Attractiveness of Savings Accounts
+### Conditions for the Attractiveness of Savings Accounts
 
 An individual of the species “homo oeconomicus”, blessed, we presume, with the facility of “rational expectations”, can be imagined in the situation of needing to decide on whether to put money into a “savings account” or perhaps to follow some other strategy with his money, over a period of time.
 It is not widely advertised by American financial or banking institutions, but the rate of interest that they would pay on deposit or “money market” accounts might be lower than the rational expectation for the rate of inflation relevant for the national currency.
@@ -47,7 +47,7 @@ But of course we can note that in those days, although depositors could earn a g
 	
 It seems that there have been times, historically, when there would be “good bankers”, like maybe a Rothschild, or a Morgan, or a Giannini, and recently or now we seem, comparatively, to have been in the era of bank executives who win, as players, if their employer does not fail during their time as employees, and lose,  as players, if the bank fails and is absorbed through something like the American FDIC, but then do not really LOSE BIG (with need to pay damages) by having simply the status of employees of a corporation. (In the USA a bank that is not a corporation is very rare; an example of that is Brown Brothers Harriman and Company.)
 
-Contracts and Justice
+### Contracts and Justice
 
 In Game Theory there is generally the concept of “payoffs”, if the game is not simply a game of win or lose (or win, lose, or draw). The game may be concerned with actions all to be taken like at the same time so that the utility measure for defining the payoffs could be taken to be any practical currency with good divisibility and measurability properties at the relevant instant of time. 
 	
@@ -65,7 +65,7 @@ It seems that inflation affecting currencies is GENERALLY or NORMALLY with some 
 	
 My recommendation to economists generally and to planners who may influence the economic and business rules operating within or among states is to consider the value of economic and business conditions where it is possible to deal well with longer term contracts. Such contracts, for example, have notably been of use in the past with public works projects.  
 
-National Money and Provincial Money
+### National Money and Provincial Money
 
 If the money used in the central capital areas of a nation is also used in the provinces and if the provinces also have governments and local taxes then the quality of the money ordained by the Sovereign on the national level will affect the conditions for trade and investment, etc. in any province. For example we could think of the UK and of Scotland as the province. If, say, a Scot named Adam Smith has a temporary surplus of earned income over expenses then what can he do with this surplus that is both cautious and wise? 	 
 
@@ -79,7 +79,7 @@ Thus we can see how the cantons of Switzerland themselves, as economic entities,
 	
 In relation to these considerations I suggest that, in general, if the money that must be used by a set of provinces of an aggregative state is of a comparatively higher level of quality then that this circumstance can favor decisions in the provinces in favor of more thrifty options or alternatives.
 
-Contractual Reliability as a Pattern of Culture
+### Contractual Reliability as a Pattern of Culture
 
 There have often been attempts by various students of history or writers on Economics to link times and places of good economic progress to cultural circumstances that might be imagined to favor, somehow, the good fortune.
 	
@@ -93,7 +93,7 @@ My point is simply that good reliability of the estimates of the future value of
 	
 And the general pattern, within a State or a zone of legal customs and rules, becomes effectively a part of the business culture there and we can see that, other things being equal, a more favorable “business culture” should be expected, at least as long as we remain dependent on “private enterprise” and on entrepreneurs, if only on a partial scale, to enhance economic progress and the effective value of the products produced within the State or zone. 
 
-Investment Banking and the Quality of a Local Currency
+### Investment Banking and the Quality of a Local Currency
 
 It can be observed, for example, that the income acquired as wages through the labor of workers working, perhaps, in the “City of London”, in the area of “investment banking” contributes a dispro-portionate part of the total income coming into the UK as part of the “gross national product” of the UK. Some of these workers may be “quants” who are actually mathematicians working similarly to actuaries. Now the activities of all the banks and financial and related enterprises there in the City or in London naturally interact with the characteristics of the currency used. Of course the London office of J. P. Morgan Chase, for example, may do most of its transactions on other bases than in terms of pounds. But the comparative quality and stability of the pound will naturally affect the attitudes of all the participants in the financial businesses there. We can observe also that the prominence, in areas of finance, of London, is not a recent development in time but that it goes back, in time, to when the Empire was still a successful and profitable enterprise and when the pound had become the Number One currency of the world (or at least the Number One currency for TRADING purposes in the later part of its good era).
 	
