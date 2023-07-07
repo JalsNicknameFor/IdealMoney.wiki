@@ -5,3 +5,4 @@
 * [Ideal Money and the Motivation of Savings and Thrift (Honesty)](https://github.com/JalsNicknameFor/IdealMoney/wiki/Ideal-Money-and-the-Motivation-of-Savings-and-Thrift-(Honesty))
 * [Ideal Money and Asymptotically Ideal Money](https://github.com/JalsNicknameFor/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Ideal-Money)
 ## The Nashian Orientation of Bitcoin
+* [On the Relevance of John Nash's Ideal Money and Bitcoin](https://github.com/JalsNicknameFor/IdealMoney/wiki/On-the-Relevance-of-John-Nash's-Ideal-Money-and-Bitcoin)
