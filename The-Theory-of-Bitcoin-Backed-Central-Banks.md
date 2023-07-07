@@ -12,13 +12,13 @@ Theymos’ observation is apolitical in direct interpretation but reading betwee
 
 > +1 theymos.  Don't use this patch, it'll make you incompatible with the network, to your own detriment.We can phase in a change later if we get closer to needing it.
 
-**The dialogue that ensures is significant:**
+The dialogue that ensures is significant:
 
 > Jgarzik: IMO it's a marketing thing.  It's tough to get people to buy into a system, if the network is technically incapable of supporting high transaction rates.
 
-> **FreeMoney: Satoshi just said it can be changed, so technically the network is capable.**
+> FreeMoney: Satoshi just said it can be changed, so technically the network is capable.
 
-> **Jgarzik:It is also an incompatible change, as you see.....**
+> Jgarzik:It is also an incompatible change, as you see.....
 
 A little more context is useful.  Garzick posted his patch in December of 2010, earlier in September he posted this suggestion:
 
@@ -28,13 +28,13 @@ We can see he is  thinking about the economic reality of the cost of verifying t
 
 > Another option is to reduce the number of free transactions allowed per block before transaction fees are required.  Nodes only take so many KB of free transactions per block before they start requiring at least 0.01 transaction fee.
 
-> **The threshold should probably be lower than it currently is.**
+> The threshold should probably be lower than it currently is.
 
 > I don't think the threshold should ever be 0.  We should always allow at least some free transactions.
 
 There is careful language here.  To some to ‘always allow’ free transactions means that anyone should be able to get into a block for free.  This can’t possibly be the intention because the discussion here is about where the limitation should be set, not whether or not it exists or should exist. This is however depending on the scope of the variables you wish to debate about.  Without explaining further, in order to proceed with only reasonable readers, we simply state that at some point something needs to be “bounded” in order to pay the cost of energy expended to secure the network. The question is what should be limited and in what way. 
 
-**Satoshi goes on in a post the next day, and the timeline becomes relevant:**
+Satoshi goes on in a post the next day, and the timeline becomes relevant:
 
 > Currently, paying a fee is controlled manually with the -paytxfee switch.  It would be very easy to make the software automatically check the size of recent blocks to see if it should pay a fee.  We're so far from reaching the threshold, we don't need that yet.  It's a good idea to see how things go with controlling it manually first anyway.
 
@@ -48,15 +48,15 @@ In today’s scaling debate the center of it has been around whether or not the 
 
 But the debate doesn’t reference a previous threshold and most people interested and involved in the discussions, if they weren’t early developers of the project, don’t know about an earlier threshold.  This is because the node/miner paradigm is new. 
 
-**In the white paper nodes both mine and verify transactions:**
+In the white paper nodes both mine and verify transactions:
 
-> **The steps to run the network are as follows:**
-> **1) New transactions are broadcast to all nodes.**
-> **2) Each node collects new transactions into a block.**
-> **3) Each node works on finding a difficult proof-of-work for its block.**
-> **4) When a node finds a proof-of-work, it broadcasts the block to all nodes.**
-> **5) Nodes accept the block only if all transactions in it are valid and not already spent.**
-> **6) Nodes express their acceptance of the block by working on creating the next block in the chain, using the hash of the accepted block as the previous hash.**
+> The steps to run the network are as follows:
+> 1) New transactions are broadcast to all nodes.
+> 2) Each node collects new transactions into a block.
+> 3) Each node works on finding a difficult proof-of-work for its block.
+> 4) When a node finds a proof-of-work, it broadcasts the block to all nodes.
+> 5) Nodes accept the block only if all transactions in it are valid and not already spent.
+> 6) Nodes express their acceptance of the block by working on creating the next block in the chain, using the hash of the accepted block as the previous hash.
 
 There aren't nodes that aren’t miners expressed in the paper nor are the miners that aren’t nodes references.  But in actuality today there are mining pools that arose by which many different mining machines reference a single node implementation and many people run nodes to verify their transactions without hashing for new blocks. 
 
@@ -74,7 +74,7 @@ It is understood that the difficulty adjustment algorithm Satoshi implemented is
 
 > The price of any commodity tends to gravitate toward the production cost. If the price is below cost, then production slows down. If the price is above cost, profit can be made by generating and selling more. At the same time, the increased production would increase the difficulty, pushing the cost of generating towards the price.
 
-**In technical terms from the whitepaper:**
+In technical terms from the whitepaper:
 
 > …proof-of-work difficulty is determined by a moving average targeting an average number of blocks per hour. If they're generated too fast, the difficulty increases.
 
@@ -88,7 +88,7 @@ This problem extends from Satoshi’s whitepaper as a solution to address the do
 
 > We have proposed a system for electronic transactions without relying on trust. We started with the usual framework of coins made from digital signatures, which provides strong control of ownership, but is incomplete without a way to prevent double-spending. To solve this, we proposed a peer-to-peer network using proof-of-work to record a public history of transactions that quickly becomes computationally impractical for an attacker to change if honest nodes control a majority of CPU power.
 
-**The whitepaper makes the conjecture that nodes:**
+The whitepaper makes the conjecture that nodes:
 
 > …vote with their CPU power, expressing their acceptance of valid blocks by working on extending them and rejecting invalid blocks by refusing to work on them. Any needed rules and incentives can be enforced with this consensus mechanism.
 
@@ -96,13 +96,13 @@ The question from the origins of Bitcoin was always how to pay the distributed c
 
 ### The Economic Implications of Bitcoin’s Security Trade Offs
 
-**The dialogue where Garzick proposed his patch continued on the same day:**
+The dialogue where Garzick proposed his patch continued on the same day:
 
 > Martin: No, it's incompatible if just a few people change their behaviour. To roll out a change to the network you need to get most of the clients understanding both the old and the new protocol, and then when you have a majority you turn on the new protocol.
 
 This is where the old paradigm is needed for proper context.  It is only just being understood that there is a game-theoretical problem of network upgrading.  Garzick reveals he is already acting in response to his future considerations of the strategies that might play, out or rather that would be available, depending on what limitations the code implies:
 
-> **You just described a whole-network upgrade.  I'd call that an incompatible change Smiley**
+> You just described a whole-network upgrade.  I'd call that an incompatible change Smiley
 
 > The effort to raise the transaction rate limit is the same as the effort to change the fundamental nature of bitcoins: convince the vast majority to upgrade.
 
@@ -110,12 +110,12 @@ This is where the old paradigm is needed for proper context.  It is only just be
 
 Satoshi’s next post is very significant historically for the present day scaling debate as many users that oppose the block size limitation use this as evidence that Satoshi opposed it ultimately as well: 
 
-> **It can be phased in, like:**
+> It can be phased in, like:
 
-> **if (blocknumber > 115000)**
->    **maxblocksize = largerlimit**
+> if (blocknumber > 115000)
+>    maxblocksize = largerlimit
 
-> **It can start being in versions way ahead, so by the time it reaches that block number and goes into effect, the older versions that don't have it are already obsolete.**
+> It can start being in versions way ahead, so by the time it reaches that block number and goes into effect, the older versions that don't have it are already obsolete.
 
 We can see however at face value Satoshi is buying the solution more time at the expense of the problem that Garzick has revealed. The next three posts reinforce this context:
 
@@ -123,7 +123,7 @@ We can see however at face value Satoshi is buying the solution more time at the
 
 > Appamatto: I agree, especially since generators are both the source of blocks and "votes" in the network.  Since a block restriction would allow generators to charge higher transaction fees, they might "vote" against an increase in the max size in the future.
 
-> **It seems unlikely to be a real problem though.**
+> It seems unlikely to be a real problem though.
 
 > Caveden: Honestly, I'd like to get rid of such rule. I find it dangerous. But I can't think of an easy way to stop flooding without it, though.
 
@@ -133,13 +133,13 @@ This seemingly innocent limitation that Satoshi added as a possibly temporary me
 
 > By default Bitcoin will not created blocks larger than 250kb even though it could do so without a hard fork. We have now reached this limit. Transactions are stacking up in the memory pool and not getting cleared fast enough.
 
-> **What this means is, you need to take a decision and do one of these things:**
+> What this means is, you need to take a decision and do one of these things:
 
 > Start your node with the -blockmaxsize flag set to something higher than 250kb, for example -blockmaxsize=1023000. This will mean you create larger blocks that confirm more transactions. You can also adjust the size of the area in your blocks that is reserved for free transactions with the -blockprioritysize flag.
 
 > Change your nodes code to de-prioritize or ignore transactions you don't care about, for example, Luke-Jr excludes SatoshiDice transactions which makes way for other users.
 
-> **Do nothing.**
+> Do nothing.
 
 > If everyone does nothing, then people will start having to attach higher and higher fees to get into blocks until Bitcoin fees end up being uncompetitive with competing services like PayPal.
 
@@ -149,7 +149,7 @@ This seemingly innocent limitation that Satoshi added as a possibly temporary me
 
 > The existing Visa credit card network processes about 15 million Internet purchases per day worldwide. Bitcoin can already scale much larger than that with existing hardware for a fraction of the cost. It never really hits a scale ceiling. If you're interested, I can go over the ways it would cope with extreme size.  By Moore's Law, we can expect hardware speed to be 10 times faster in 5 years and 100 times faster in 10. Even if Bitcoin grows at crazy adoption rates, I think computer speeds will stay ahead of the number of transactions.
 
-**Satoshi goes on to explain what he envisions as a fee market:**
+Satoshi goes on to explain what he envisions as a fee market:
 
 > I don't anticipate that fees will be needed anytime soon, but if it becomes too burdensome to run a node, it is possible to run a node that only processes transactions that include a transaction fee. The owner of the node would decide the minimum fee they'll accept. Right now, such a node would get nothing, because nobody includes a fee, but if enough nodes did that, then users would get faster acceptance if they include a fee, or slower if they don't. The fee the market would settle on should be minimal. If a node requires a higher fee, that node would be passing up all transactions with lower fees. It could do more volume and probably make more money by processing as many paying transactions as it can. The transition is not controlled by some human in charge of the system though, just individuals reacting on their own to market forces.
 
@@ -173,7 +173,7 @@ Of Selgin and his free bank theory Nick Szabo, of whose theory of collectibles w
 
 > High inflation causes savers and creditors large tangible harms, as we see today in Venezuela, Iran, Sudan, Nigeria, Argentina, &c. But alleged harms caused by much lower levels of "bad deflation" are very causally remote from monetary decisions -- it's ideological speculation.
 
-**Szabo finished by concluding:**
+Szabo finished by concluding:
 
 > While macroeconomic debates are very popular in the fiat central banking world, where monetary decisions are highly political, they are nevertheless ideological speculations not science.
 
@@ -199,7 +199,7 @@ Thus Selgin takes these traits of money and extends them out as a matrix to illu
 
 > Such money consists of objects or units which, though lacking nonmonetary value, are absolutely rather than contingently scarce. More generally a synthetic commodity money is money that lacks nonmonetary value but is nevertheless reproducible only at a positive and rising marginal production cost, if indeed it can be reproduced at any cost at all.
 
-**Selgin goes on in more detail about what a synthetic commodity money implies and constitutes:**
+Selgin goes on in more detail about what a synthetic commodity money implies and constitutes:
 
 > Because the real resource cost of a given real stock of synthetic commodity money need not be any greater than that of a comparable stock of fiat money, a synthetic commodity standard is free from the cost disadvantages of a genuine commodity standard. Because its scarcity, though immutable, is nevertheless contrived, that scarcity isn’t subject to changes stemming either from raw-material discoveries or from technological innovations. Because a synthetic commodity money has no alternative, nonmonetary uses, there is no such thing as a varying nonmonetary demand for it that can alter its purchasing power. Finally, like that of a genuine commodity money but, unlike that of a fiat money, the supply of a synthetic commodity money isn’t subject to politically-motivated or capricious modification.
 
@@ -237,7 +237,7 @@ This means Ruritanian rules don’t apply to centrally banked currency areas.  H
 
 ### The Search For an Ideal Basis for Money
 
-**Selgin lists popular alternative proposals to central banks in his Theory of Free Banking:**
+Selgin lists popular alternative proposals to central banks in his Theory of Free Banking:
 
 > Some of the more popular alternatives for central bank monetary policy are: 1. money supply changes aimed at stabilizing some index of prices; 2. money supply changes aimed at pegging some interest or discount rate; 3. money supply changes aimed at achieving "full employment"; and 4. money supply changes aimed at achieving a fixed percent rate of growth of the monetary base or of some monetary aggregate. Each of these alternatives involves a knowledge surrogate or policy guideline which substitutes for knowledge surrogates present under free banking.
 
@@ -311,7 +311,7 @@ Selgin notes the constancy of prices from the view of the users of the elastical
 
 > All this implies that monetary reform proposals aimed at achieving money of constant purchasing power are superfluous. One such proposal recommends the use of inside money that is a claim to an assortment or "basket" of commodities. Besides being more complicated and costly to administer, a multiple-commodity standard actually has no advantage over free banking with a single-commodity standard as a means for eliminating debtor-creditor injustice, so there is no reason for considering it.
 
-**The end result implying the end of the present day function of central banks:**
+The end result implying the end of the present day function of central banks:
 
 > Once the supply of currency is assumed to be taken care of, the central bank can simply withdraw from the scene, and a policy of "free deposit banking" (without competitive note issue) is all that is needed to ensure the maintenance of monetary equilibrium
 
