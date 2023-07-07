@@ -9,4 +9,4 @@
 * [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
 * [Hal Finney's Theory of Bitcoin Backed Banks](https://github.com/JalsNicknameFor/IdealMoney/wiki/Hal-Finney's-Theory-of-Bitcoin-Backed-Banks)
 * [The Theory of Bitcoin Backed Central Banks](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-Theory-of-Bitcoin-Backed-Central-Banks)
-* [The Nashian Orientation of Bitcoin A Theory of Bitcoin and Money](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
+* [The Nashian Orientation of Bitcoin](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
