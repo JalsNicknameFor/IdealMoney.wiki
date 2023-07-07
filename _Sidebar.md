@@ -1,3 +1,3 @@
-# Ideal Money
+## Ideal Money
 
-# The Nashian Orientation of Bitcoin
+## The Nashian Orientation of Bitcoin
