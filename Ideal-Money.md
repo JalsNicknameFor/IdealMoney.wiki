@@ -4,7 +4,7 @@ The special commodity or medium that we call money has a long and interesting hi
 	
 So I wish to present the argument that various interests and groups, notably including “Keynesian” economists, have sold to the public a “quasi-doctrine” which teaches, in effect, that “less is more” or that (in other words) “bad money is better than good money”. Here we can remember the classic ancient economics saying called “Gresham’s law” which was “The bad money drives out the good”. The saying of Gresham’s is mostly of interest here because it illustrates the “old” or “classical” concept of “bad money” and this can be contrasted with more recent attitudes which have been very much influenced by the Keynesians and by the results of their influence on government policies since the 30s. 
 
-Digression on the Philosophy of Money 
+### Digression on the Philosophy of Money 
 
 It seems to be relevant to the politics of state decisions that affect the character of currency systems promoted by states that there are typical popular attitudes in relation to money. Although money itself is merely an artifact of practical usefulness in human societies and/or civilizations, there are some traditional or popular views associating money with sin or immorality or unethical or unjust behavior. And such views can have the effect that an ideal of good money does not seem such a good cause as an ideal of a good public water supply. There is also, for example, the Islamic concept which has the effect of classing as “usury” any lending of money at interest. (Here we can wonder about what sort of inflation rates might have been typical for any major varieties of money, such as Byzantine money, at the times actually contemporaneous with the Prophet Mohammed.) 
 	
@@ -16,7 +16,7 @@ Economics has been called “the dismal science” and it is certainly an area o
 	
 And philosophically viewed, money exists only because humanity does not live under “Garden of Eden” conditions and there are specializations of labor functions. So we are always exchanging, mediated by money transfers, the differing fruits of our varied forms of labor. 
 
-Welfare Economics 
+### Welfare Economics 
 
 A related topic, which we can’t fully consider in a single lecture, is that of the considerations to be given by society and the national state to “social equity” and the general “economic welfare”. Here the key viewpoint is methodological, as we see it. HOW should society and the state authorities seek to improve economic welfare generally and what should be done at times of abnormal economic difficulties or “depression”? 
 
