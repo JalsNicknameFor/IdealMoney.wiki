@@ -6,3 +6,4 @@
 * [Ideal Money and Asymptotically Ideal Money](https://github.com/JalsNicknameFor/IdealMoney/wiki/Ideal-Money-and-Asymptotically-Ideal-Money)
 ## The Nashian Orientation of Bitcoin
 * [On the Relevance of John Nash's Ideal Money and Bitcoin](https://github.com/JalsNicknameFor/IdealMoney/wiki/On-the-Relevance-of-John-Nash's-Ideal-Money-and-Bitcoin)
+* [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
