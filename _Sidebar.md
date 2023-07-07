@@ -10,3 +10,4 @@
 * [Hal Finney's Theory of Bitcoin Backed Banks](https://github.com/JalsNicknameFor/IdealMoney/wiki/Hal-Finney's-Theory-of-Bitcoin-Backed-Banks)
 * [The Theory of Bitcoin Backed Central Banks](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-Theory-of-Bitcoin-Backed-Central-Banks)
 * [The Nashian Orientation of Bitcoin](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-Nashian-Orientation-of-Bitcoin-A-Theory-of-Bitcoin-and-Money)
+*[Ergo, Bitcoin is Nash's Ideal Money](https://github.com/JalsNicknameFor/IdealMoney/wiki/Ergo,-Bitcoin-is-Nash's-Ideal-Money)
