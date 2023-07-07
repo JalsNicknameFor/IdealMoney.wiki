@@ -7,3 +7,4 @@
 ## The Nashian Orientation of Bitcoin
 * [On the Relevance of John Nash's Ideal Money and Bitcoin](https://github.com/JalsNicknameFor/IdealMoney/wiki/On-the-Relevance-of-John-Nash's-Ideal-Money-and-Bitcoin)
 * [The ICPI and Bitcoin as an Ideal Money Basis](https://github.com/JalsNicknameFor/IdealMoney/wiki/The-ICPI-and-Bitcoin-as-an-Ideal-Money-Basis)
+* [Hal Finney's Theory of Bitcoin Backed Banks](https://github.com/JalsNicknameFor/IdealMoney/wiki/Hal-Finney's-Theory-of-Bitcoin-Backed-Banks)
