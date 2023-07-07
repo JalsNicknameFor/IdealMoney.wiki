@@ -90,7 +90,7 @@ This problem extends from Satoshi’s whitepaper as a solution to address the do
 
 **The whitepaper makes the conjecture that nodes:**
 
-…v> ote with their CPU power, expressing their acceptance of valid blocks by working on extending them and rejecting invalid blocks by refusing to work on them. Any needed rules and incentives can be enforced with this consensus mechanism.
+> …vote with their CPU power, expressing their acceptance of valid blocks by working on extending them and rejecting invalid blocks by refusing to work on them. Any needed rules and incentives can be enforced with this consensus mechanism.
 
 The question from the origins of Bitcoin was always how to pay the distributed computing network for the security required to store and transfer value within it.
 
