@@ -22,7 +22,7 @@ A related topic, which we can’t fully consider in a single lecture, is that of
 
 We can’t go into it all, but we feel that actions which are clearly understandable as designed for the purpose of achieving a “social welfare” result are best. And in particular, programs of unemployment compensation seem to be comparatively well structured so that they can operate in proportion to the need. 
 
-Money, Utility, and Game Theory 
+### Money, Utility, and Game Theory 
 
 In the sort of game theory that is studied and applied by economists the concept of “utility” is very fundamental and essential. Von Neumann and Morgenstern give a notably good and thorough treatment of utility in their book (on game theory and economic behavior). The concept of utility (mathematical) does indeed predate the book of Von Neumann and Morgenstern. And for example, as a concept, mathematical utility can be traced back to a paper published in 1886 in Pisa by G. B. Antonelli.
 	
@@ -38,7 +38,7 @@ In this context we can see how the “quality” of a money standard can strongl
 	
 And also, if we view money as of importance in connection with transfers of utility, we can see that money itself is a sort of “utility”, using the word in another sense, comparable to supplies of water, electric energy or telecommunications. And then, if we think about it, we can consider the quality of money as comparable to the quality of some “public utility” like the supply of electric energy or of water. 
 
-“Keynesians” 
+### “Keynesians” 
 
 The thinking of J. M. Keynes was actually multi- dimensional and consequently there are quite different varieties of persons at the present time who follow, in one way or another, some of the thinking of Keynes. And of course SOME of his thinking was scientifically accurate and thus not disputable. For example, an early book written by Keynes was the mathematical text “A Treatise on Probability”. 
 	
@@ -46,11 +46,11 @@ The label “Keynesian” is convenient, but to be safe we should have a defined
 	
 So let us define “Keynesian” to be descriptive of a “school of thought” that originated at the time of the devaluations of the pound and the dollar in the early 30’s of the 20th century. Then, more specifically, a “Keynesian” would favor the existence of a “manipulative” state establishment of central bank and treasury which would continuously seek to achieve “economic welfare” objectives with comparatively little regard for the long term reputation of the national currency and the associated effects of that on the reputation of financial enterprises domestic to the state. And indeed a very famous saying of Keynes was ”...in the long run we will all be dead ...”. 
 
-Ideal Money as a Concept 
+### Ideal Money as a Concept 
 
 A paper has already been published on the topic of “Ideal Money” and with that title. That paper of ours was published in the Southern Economic Journal after a lecture had been given on that topic at the meeting of the Southern Economic Association in Tampa, Florida. So it is better now not to cover again in full the grounds of the ideas presented there and the specifics about how “ideal money” currencies could be arranged for by using linkage to an appropriate index of the prices of internationally traded commodities. (Note that gold and silver are EXAMPLES of internationally traded commodities.) 
 
-In Transition to Optimal Standards 
+### In Transition to Optimal Standards 
 
 Our view is that if it is viewed scientifically and rationally (which is psychologically difficult!) that money should have the function of a standard of measurement and thus that it should become comparable to the watt or the hour or a degree of temperature. And money, as an efficient practical means of transferring utility, naturally links directly with the game theoretic idea of “TU games” (games with transferable utility). 
 	
@@ -62,7 +62,7 @@ But it seems very likely that, although that scheme for arranging for a system o
 	
 (One can observe, for comparison, the difficulties that are found in connection with issues of which national regions should or should not be included with the group making use of the new “euro” currency. For example, the Turks would like to become club members but the Scandinavians and the U.K. British are not convinced that they would be beneficiaries by inclusion.) 
 
-The Confessional of Targeting 
+### The Confessional of Targeting 
 
 It was the observation of a new “line” that has become popular with those responsible for “central banking” functions relating to national currencies that gave us the idea for the study of “asymptotically ideal” money. 
 	
@@ -76,7 +76,7 @@ But of course, also, central monetary authorities of a state cannot actually do 
 	
 In the USA the standard domestic “cost of living” index has a long history and it actually originated back in the days when the USA was still on the “gold standard” with regard to the monetary standards being accepted then. And most states nowadays having large domestic economies also have some sort of an analogous index of prices. 
 
-Currencies in Competition 
+### Currencies in Competition 
 
 It is observable that certain types of financial enterprises, such as large internationally operating insurance companies, tend to migrate to national homes where the national currency is of at least comparatively higher quality (such as, e. g., Switzerland). 
 	
@@ -100,7 +100,7 @@ Of course when a currency, for a time, does have a specification of its value be
 	
 For example, if all sorts of non-European countries decided to define the values of their currencies as on a par with the euro, without actually joining into any system of cooperative regulations associated with that, then the effect of that would seem likely to destabilize the stability of the euro if it would otherwise be highly stable and of good value quality. 
 
-Political Evolution 
+### Political Evolution 
 
 There perhaps will always be “politics”, like also “death and taxes”. But it is sometimes remarkable how political contexts can evolve. And in relation to that I think that it is possible that “the Keynesians” are like a political faction that will become less influential as a result of political evolution. The “Keynesian” view of things did not come into existence until after the time when what we can call “Bolshevik communism” had become established in Russia. And by this label we wish to differentiate between any theoretical or ideal concept of communism and the actual form of governing regime structure that came to exercise state power in Moscow. (All over the world varieties of states make claims to have governments very properly or even ideally devoted to the interests of the citizens or nationals of those states and always an externally located critic can argue that the government is actually a sort of despotism.) The Keynesians implicitly always have the argument that some good managers can do things of beneficial value, operating with the treasury and the central bank, and that it is not needed or appropriate for the citizenry or the “customers” of the currency supplied by the state to actually understand, while the managers are managing, what exactly they are doing and how it will affect the “pocketbook” circumstances of these customers. 
 	
@@ -108,7 +108,7 @@ I see this as analogous to how the “Bolshevik communists” were claiming to p
 	
 So I see the Keynesians as in a weak sense comparable to the “Bolsheviks” because of the support of both parties for a certain “lack of transparency” relating to the functions of government as seen by the citizenry. And for both of them it can be said that they tend to think in terms of government agencies operating in a benevolent fashion that is, however, beyond the comprehension of the citizens of the state. And this parallel makes it seem not implausible that a process of political evolution might lead to the expectation on the part of citizens in the “great democracies” that they should be better situated to be able to understand whatever will be the monetary policies which, indeed, are typically of great importance to citizens who may have alternative options for where to place their “savings”.
 
-/////////////Opening for Questions or Debate%%%%%%%%%%%%%%%%%%%
+### /////////////Opening for Questions or Debate%%%%%%%%%%%%%%%%%%%
 
 (The talk text, just for the “ideal money” topic, originally derives from my outline for the lectures given at various specific locations of the “European School of Economics” in Italy during October 1997. Subsequent to that time, after consulting with some of the economics faculty at Princeton, I learned of the work and publications of Friedrich von Hayek. I must say that my thinking is apparently quite parallel to his thinking in relation to money and particularly with regard to the non-typical viewpoint in relation to the functions of the authorities which in recent times have been the sources of currencies (earlier “coinage”).) 
 	
