@@ -12,13 +12,13 @@ Theymos’ observation is apolitical in direct interpretation but reading betwee
 
 > +1 theymos.  Don't use this patch, it'll make you incompatible with the network, to your own detriment.We can phase in a change later if we get closer to needing it.
 
-#The dialogue that ensures is significant: 
+**The dialogue that ensures is significant: **
 
 > Jgarzik: IMO it's a marketing thing.  It's tough to get people to buy into a system, if the network is technically incapable of supporting high transaction rates.
 
 > **FreeMoney: Satoshi just said it can be changed, so technically the network is capable.**
 
-> #Jgarzik:It is also an incompatible change, as you see.....
+> **Jgarzik:It is also an incompatible change, as you see.....**
 
 A little more context is useful.  Garzick posted his patch in December of 2010, earlier in September he posted this suggestion:
 
@@ -28,7 +28,7 @@ We can see he is  thinking about the economic reality of the cost of verifying t
 
 > Another option is to reduce the number of free transactions allowed per block before transaction fees are required.  Nodes only take so many KB of free transactions per block before they start requiring at least 0.01 transaction fee.
 
-> #The threshold should probably be lower than it currently is.
+> **The threshold should probably be lower than it currently is.**
 
 > I don't think the threshold should ever be 0.  We should always allow at least some free transactions.
 
