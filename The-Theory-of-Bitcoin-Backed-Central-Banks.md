@@ -48,7 +48,7 @@ In today’s scaling debate the center of it has been around whether or not the 
 
 But the debate doesn’t reference a previous threshold and most people interested and involved in the discussions, if they weren’t early developers of the project, don’t know about an earlier threshold.  This is because the node/miner paradigm is new. 
 
-**In the white paper nodes both mine and verify transactions: **
+**In the white paper nodes both mine and verify transactions:**
 
 > **The steps to run the network are as follows:**
 > **1) New transactions are broadcast to all nodes.**
@@ -74,7 +74,7 @@ It is understood that the difficulty adjustment algorithm Satoshi implemented is
 
 > The price of any commodity tends to gravitate toward the production cost. If the price is below cost, then production slows down. If the price is above cost, profit can be made by generating and selling more. At the same time, the increased production would increase the difficulty, pushing the cost of generating towards the price.
 
-**In technical terms from the whitepaper: **
+**In technical terms from the whitepaper:**
 
 > …proof-of-work difficulty is determined by a moving average targeting an average number of blocks per hour. If they're generated too fast, the difficulty increases.
 
@@ -173,7 +173,7 @@ Of Selgin and his free bank theory Nick Szabo, of whose theory of collectibles w
 
 > High inflation causes savers and creditors large tangible harms, as we see today in Venezuela, Iran, Sudan, Nigeria, Argentina, &c. But alleged harms caused by much lower levels of "bad deflation" are very causally remote from monetary decisions -- it's ideological speculation.
 
-**Szabo finished by concluding: **
+**Szabo finished by concluding:**
 
 > While macroeconomic debates are very popular in the fiat central banking world, where monetary decisions are highly political, they are nevertheless ideological speculations not science.
 
@@ -199,9 +199,9 @@ Thus Selgin takes these traits of money and extends them out as a matrix to illu
 
 > Such money consists of objects or units which, though lacking nonmonetary value, are absolutely rather than contingently scarce. More generally a synthetic commodity money is money that lacks nonmonetary value but is nevertheless reproducible only at a positive and rising marginal production cost, if indeed it can be reproduced at any cost at all.
 
-**Selgin goes on in more detail about what a synthetic commodity money implies and constitutes: **
+**Selgin goes on in more detail about what a synthetic commodity money implies and constitutes:**
 
-B> ecause the real resource cost of a given real stock of synthetic commodity money need not be any greater than that of a comparable stock of fiat money, a synthetic commodity standard is free from the cost disadvantages of a genuine commodity standard. Because its scarcity, though immutable, is nevertheless contrived, that scarcity isn’t subject to changes stemming either from raw-material discoveries or from technological innovations. Because a synthetic commodity money has no alternative, nonmonetary uses, there is no such thing as a varying nonmonetary demand for it that can alter its purchasing power. Finally, like that of a genuine commodity money but, unlike that of a fiat money, the supply of a synthetic commodity money isn’t subject to politically-motivated or capricious modification.
+> Because the real resource cost of a given real stock of synthetic commodity money need not be any greater than that of a comparable stock of fiat money, a synthetic commodity standard is free from the cost disadvantages of a genuine commodity standard. Because its scarcity, though immutable, is nevertheless contrived, that scarcity isn’t subject to changes stemming either from raw-material discoveries or from technological innovations. Because a synthetic commodity money has no alternative, nonmonetary uses, there is no such thing as a varying nonmonetary demand for it that can alter its purchasing power. Finally, like that of a genuine commodity money but, unlike that of a fiat money, the supply of a synthetic commodity money isn’t subject to politically-motivated or capricious modification.
 
 ### Notes On Transmutation
 
